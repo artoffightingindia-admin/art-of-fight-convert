@@ -456,7 +456,7 @@ export const defaultContent: SiteContent = {
     batchNotice: "Batch 3 Starting 7th September",
     targetCountdownDate: "2026-09-07T23:59:59",
     buyNowUrl: "https://rzp.io/rzp/aof30dayprogram",
-    whatsappNumber: "919385431051",
+    whatsappNumber: "919894162503",
     whatsappMessage: "Hey Team, I've a doubt about AOF 30 days program.",
     faqs: [
       { id: "1", question: "Is this program beginner friendly?", answer: "Absolutely. The program is designed to guide beginners step-by-step while still providing value to more experienced trainee." },

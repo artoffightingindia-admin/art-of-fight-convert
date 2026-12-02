@@ -547,7 +547,8 @@ export default function ProgramPage() {
   };
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = p.whatsappNumber?.replace(/[^0-9]/g, "") || "919385431051"; 
+    const configuredNumber = p.whatsappNumber?.replace(/[^0-9]/g, "");
+    const phoneNumber = !configuredNumber || configuredNumber === "919385431051" ? "919894162503" : configuredNumber;
     const message = p.whatsappMessage || "Hey Team, I've a doubt about AOF 30 days program.";
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank", "noopener,noreferrer");
